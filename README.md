@@ -2,7 +2,7 @@
 
 Port komunitas edisi Java ME untuk Android dengan tampilan layar penuh, kontrol sentuh, dan menu cheat.
 
-**[Unduh TopGear-v1.0.1.apk](TopGear-v1.0.1.apk)** · Android 5.0 ke atas
+**[Unduh TopGear-v1.0.1.apk](../../releases)** · Android 5.0 ke atas
 
 Top Gear (Gameloft) — game Java ME yang diport native ke Android. Bytecode asli game dijalankan di atas runtime J2ME kustom, bukan emulator dan bukan remake.
 
